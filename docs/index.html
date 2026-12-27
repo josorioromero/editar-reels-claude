@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Editar reels con Claude</title>
+<meta name="description" content="Descarga la skill e instálala en tu Mac en cuatro pasos.">
+<style>
+:root{--fondo:#fbfaf7;--texto:#1d1c1a;--suave:#625e57;--linea:#dedad1;--acento:#b3401f;--sobre:#fff;--caja:#f1eee6}
+@media (prefers-color-scheme:dark){:root{--fondo:#191816;--texto:#f1eee7;--suave:#aca69b;--linea:#383530;--acento:#f08a66;--sobre:#1d1310;--caja:#24221f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:18px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:64px 24px}
+h1{font-size:clamp(34px,8vw,48px);line-height:1.1;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h2{font-size:22px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:var(--acento)}
+.nota{color:var(--suave);font-size:16px}
+.boton{display:inline-block;border:0;border-radius:10px;background:var(--acento);color:var(--sobre);font-family:inherit;font-size:18px;font-weight:600;line-height:1.2;padding:16px 24px;text-decoration:none;cursor:pointer}
+.boton:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+.descarga{margin:28px 0 40px}.antes{margin-bottom:28px}
+.descarga .nota{margin-top:12px}
+ol{list-style:none;margin:0;padding:0;counter-reset:p}
+ol>li{counter-increment:p;position:relative;padding:28px 0 20px 52px;border-top:1px solid var(--linea)}
+ol>li::before{content:counter(p);position:absolute;left:0;top:22px;font-size:30px;font-weight:700;color:var(--acento)}
+.frase{background:var(--caja);border-radius:10px;padding:16px 18px;margin:12px 0}
+.copiar{font-size:16px;padding:11px 18px}
+section{border-top:1px solid var(--linea);padding-top:28px;margin-top:12px}
+details{padding:8px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px}
+footer{border-top:1px solid var(--linea);margin-top:36px;padding-top:20px}
+</style>
+</head>
+<body>
+<main>
+<h1>Edita tus reels con Claude</h1>
+<p>Tú grabas hablando a cámara. Claude corta los silencios y pone subtítulos, gráficos, música y efectos. No hace falta saber programar.</p>
+
+<div class="descarga">
+<a class="boton" href="https://github.com/josorioromero/editar-reels-claude/releases/latest/download/editar-reels-claude.zip">Descargar la skill</a>
+<p class="nota">Es un archivo zip pequeño. No necesitas cuenta de GitHub.</p>
+</div>
+
+<p class="antes"><strong>Antes de empezar necesitas:</strong> un Mac con 10 GB libres, la <a href="https://claude.com/download">app de Claude para Mac</a> y un plan de Claude de pago (Pro o superior).</p>
+
+<ol>
+<li><h2>Descarga el archivo</h2>
+<p>Pulsa el botón de arriba. Lo encontrarás en Descargas con el nombre <strong>editar-reels-claude.zip</strong>.</p>
+<p class="nota">¿Ves una carpeta en lugar de un zip? Safari lo ha abierto solo. Haz clic derecho en la carpeta y elige Comprimir.</p></li>
+<li><h2>Súbelo a Claude</h2>
+<p>En la app de Claude, entra en <strong>Settings → Capabilities</strong> y activa la ejecución de código y creación de archivos.</p>
+<p>Después pulsa <strong>Plugins → Add → Upload plugin</strong> y elige el zip.</p>
+<p class="nota">Si no ves Plugins, busca Customize → Skills → + → Create skill → Upload a skill.</p></li>
+<li><h2>Abre la pestaña Code</h2>
+<p>Pulsa <strong>+ New</strong>, elige <strong>Local</strong> y selecciona tu carpeta Documentos. Es un chat como el de siempre, pero puede trabajar con los vídeos de tu Mac.</p></li>
+<li><h2>Escribe este mensaje</h2>
+<div class="frase" id="frase">Acabo de instalar la skill editar-reels-claude. Empieza el tutorial.</div>
+<button class="boton copiar" type="button" id="copiar">Copiar mensaje</button>
+<p style="margin-top:16px">Claude te preguntará tu nombre y te guiará paso a paso. Las órdenes las ejecuta Claude; tú solo le das permiso.</p></li>
+</ol>
+
+<section>
+<h2>Si algo no va</h2>
+<details><summary>La skill no aparece en Code</summary><p>Cierra la app, vuelve a abrirla y crea otra sesión con la misma cuenta. Si sigue sin salir, arrastra el zip a la sesión y escribe «Instala esta skill».</p></details>
+<details><summary>La instalación se cortó a medias</summary><p>Abre otra sesión en Code y escribe «Sigue con el tutorial de editar-reels-claude». Retoma donde lo dejaste.</p></details>
+<details><summary>¿Cuánto descarga?</summary><p>Durante el tutorial, unos 3 GB de herramientas de edición. Solo ocurre la primera vez y Claude te pide permiso antes de cada paso.</p></details>
+</section>
+
+<footer class="nota">
+<p>La skill original es de Viegas Estudio (© Viegas Estudio), que la ofrece gratis en Viegas Academy FREE. Esta es una versión modificada, no oficial: añade el tutorial y el instalador para Mac. Puedes usarla en tus vídeos; no se puede revender.</p>
+<p><a href="https://github.com/josorioromero/editar-reels-claude">Ver los archivos en GitHub</a></p>
+</footer>
+</main>
+<script>
+const b=document.getElementById("copiar"),f=document.getElementById("frase");
+b.addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(f.textContent);b.textContent="Copiado"}
+  catch{getSelection().selectAllChildren(f);b.textContent="Seleccionado: pulsa Cmd + C"}
+  setTimeout(()=>b.textContent="Copiar mensaje",2500);
+});
+</script>
+</body>
+</html>

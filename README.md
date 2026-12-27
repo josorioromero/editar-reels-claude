@@ -9,6 +9,8 @@ Una skill para que Claude edite tus reels: tú grabas hablando a cámara y Claud
 
 ## Instalarla
 
+Guía sencilla con botón de descarga: https://josorioromero.github.io/editar-reels-claude/
+
 **1. Descarga la skill.** Entra en [**Releases**](../../releases/latest) y pulsa **`editar-reels-claude.zip`**. No uses el botón verde «Code» ni los archivos «Source code». Si Safari descomprime el zip al bajarlo y te deja una carpeta, haz clic derecho en ella → **Comprimir**.
 
 **2. Súbela a Claude.** En la app de Claude:
@@ -30,4 +32,4 @@ Claude te preguntará tu nombre y te llevará paso a paso. Las órdenes las ejec
 - **Cualquier otra cosa:** cuéntaselo a Claude con tus palabras.
 
 ## Créditos
-La skill original es de **Viegas Estudio** (© Viegas Estudio), que la distribuye gratis en Viegas Academy FREE. Puedes usarla en tus vídeos; no se puede revender. Esta copia privada añade el tutorial y el instalador para Mac. Más detalles en [`LEEME.md`](editar-reels-claude/LEEME.md).
+La skill original es de **Viegas Estudio** (© Viegas Estudio), que la distribuye gratis en Viegas Academy FREE. Puedes usarla en tus vídeos; no se puede revender. Esta es una versión modificada, no oficial: añade el tutorial y el instalador para Mac. Más detalles en [`LEEME.md`](editar-reels-claude/LEEME.md).
