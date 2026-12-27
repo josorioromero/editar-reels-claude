@@ -1,4 +1,4 @@
-// El rebote «estilo Apple» de Viegas Estudio (expresión rebote-al-llegar de After Effects), como ease de GSAP.
+// El rebote «estilo Apple» (expresión rebote-al-llegar de After Effects), como ease de GSAP.
 //   valor + vel · fuerza · sin(rebotes · t · 2π) / e^(frenado · t)
 // Los keyframes LLEGAN CON VELOCIDAD (curva u²) y el rebote hace el final.
 // Dura «llegada + 0,8 s»: con 2,5 rebotes/s el seno vuelve a 0 justo al terminar (sin salto final).

@@ -1,9 +1,9 @@
 ---
 name: editar-reels-claude
-description: Edita un reel vertical de cabeza parlante como un editor profesional. La primera vez guía paso a paso a la persona (tutorial e instalación). Empieza con una entrevista corta (qué toma, calidad, estilo, música, cuántos gráficos), comprueba el equipo y edita en 5 pasadas con vista previa: corte de silencios y tomas falsas, recorte del sujeto (texto detrás de la cabeza), subtítulos con palabra clave, motion graphics de cristal líquido con rebote, zooms suaves, efectos y música generados por síntesis y máster a −14 LUFS. Úsala cuando el usuario pida editar un reel, un short o un TikTok a partir de una toma suya, quiera preparar su carpeta de reels o su guía de estilo, acabe de instalar esta skill, pida el tutorial o pregunte cómo empezar, o mencione la guía «Reels paso a paso» de Viegas Estudio.
+description: Edita un reel vertical de cabeza parlante como un editor profesional. La primera vez guía paso a paso a la persona (tutorial e instalación). Empieza con una entrevista corta (qué toma, calidad, estilo, música, cuántos gráficos), comprueba el equipo y edita en 5 pasadas con vista previa: corte de silencios y tomas falsas, recorte del sujeto (texto detrás de la cabeza), subtítulos con palabra clave, motion graphics de cristal líquido con rebote, zooms suaves, efectos y música generados por síntesis y máster a −14 LUFS. Úsala cuando el usuario pida editar un reel, un short o un TikTok a partir de una toma suya, quiera preparar su carpeta de reels o su guía de estilo, acabe de instalar esta skill, pida el tutorial o pregunte cómo empezar.
 ---
 
-# Editar reels con Claude (método Viegas Estudio)
+# Editar reels con Claude
 
 La persona que te habla puede estar usando Claude por primera vez. **Háblale claro y sin jerga**, explica en una frase qué vas a hacer antes de cada paso y no le pidas que escriba comandos: los ejecutas tú.
 
@@ -50,7 +50,7 @@ Haz las preguntas **con la herramienta de preguntas con opciones** (AskUserQuest
 **Tanda 1**
 1. **¿Qué toma editamos?** Ofrece los vídeos más recientes de `Tomas/` (o que arrastre o pegue la ruta).
 2. **Calidad**: 4K (recomendado con tarjeta NVIDIA) o 1080p (mucho más rápido en Mac o sin tarjeta gráfica). Recomienda lo que dijo `check_env.py`.
-3. **Estilo**: si existe `Mi estilo/Reglas-de-estilo.md`, úsalo sin preguntar. Si no: crearlo con mis referencias (recomendado si ha dejado capturas en `referencias/`) · crearlo desde cero con preguntas · usar el estilo de ejemplo de Viegas Estudio (`{SKILL}/docs/guia-de-estilo-ejemplo.md`).
+3. **Estilo**: si existe `Mi estilo/Reglas-de-estilo.md`, úsalo sin preguntar. Si no: crearlo con mis referencias (recomendado si ha dejado capturas en `referencias/`) · crearlo desde cero con preguntas · usar el estilo de ejemplo (`{SKILL}/docs/guia-de-estilo-ejemplo.md`).
 4. **Revisión**: guiada (vista previa al final de cada pasada) · rápida (solo te pregunto la transcripción, las palabras clave y el plan de gráficos).
 
 **Tanda 2**

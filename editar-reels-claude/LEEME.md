@@ -1,12 +1,10 @@
-# Skill «editar-reels-claude» · Viegas Estudio
+# Skill «editar-reels-claude»
 
 Con esta skill, Claude edita tus reels como un editor profesional. Corta silencios y tomas falsas. Te recorta del fondo para poner texto detrás de tu cabeza. Añade subtítulos con palabra clave, motion graphics de cristal líquido con rebote y zooms suaves. Pone efectos de sonido y música. Deja el volumen a −14 LUFS, el que piden Instagram y TikTok.
 
 Empieza con unas preguntas sencillas. Después trabaja **por pasadas** y te enseña una vista previa en cada una.
 
-Acompaña a la guía «Reels paso a paso» de Viegas Estudio. La skill se descarga gratis en Viegas Academy FREE.
-
-> **Versión modificada (diciembre de 2026).** La skill original es de Viegas Estudio. Esta copia añade un tutorial para la primera vez (`docs/TUTORIAL-PRIMERA-VEZ.md`) y un instalador por pasos para Mac (`scripts/instalar_mac.sh`). En Mac, sigue el tutorial en lugar de los apartados 1 a 3.
+> Incluye un tutorial para la primera vez (`docs/TUTORIAL-PRIMERA-VEZ.md`) y un instalador por pasos para Mac (`scripts/instalar_mac.sh`). En Mac, sigue el tutorial en lugar de los apartados 1 a 3.
 
 ## Lo que necesitas
 - Una cuenta de Claude con el plan **Pro** (20 $/mes) o superior. Claude Code no está en el plan gratuito.
@@ -73,7 +71,6 @@ Si aún no tienes guía de estilo, la crea contigo, a partir de tus referencias 
 - `fonts/`: Anton, Rajdhani y Cascadia Mono (licencia SIL OFL, libres).
 
 ## Licencias y avisos
-- Scripts, plantillas y SynthFlow: © Viegas Estudio. Puedes usarlos en tus vídeos; no los revendas.
 - Las fuentes incluidas tienen licencia SIL Open Font License.
 - El modelo RobustVideoMatting tiene licencia GPL-3.0 y se descarga aparte, de su página oficial.
 - Los logos de terceros (Claude, Adobe, CapCut…) del ejemplo pertenecen a sus dueños.

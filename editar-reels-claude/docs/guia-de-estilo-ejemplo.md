@@ -1,4 +1,4 @@
-# Reglas de estilo · Viegas Estudio
+# Reglas de estilo · Ejemplo
 ## Marca y tono
 - Edición de vídeo para creadores y marcas. Tono cercano y experto, con energía.
 ## Lienzo y zona segura

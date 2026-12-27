@@ -49,7 +49,7 @@ ffprobe -v error -show_entries format=duration:stream=codec_name,width,height,r_
 
 - La toma era **3840×2160 HEVC 60 fps, 56,8 s**, pero estaba **grabada de lado**. El JSON de la app de grabación (`*-linea.json`) decía `"giro": 90`.
 - Se rota sin pérdida: `transpose=1` (90° en sentido horario) da **2160×3840 nativo**. No hay que recortar ni escalar. Siempre hay que leer los metadatos de la grabación antes de reencuadrar.
-- **Otro proceso (la app de Viegas) renombraba los archivos de la toma mientras trabajábamos.** Solución: copiar la fuente a una carpeta de trabajo propia antes de nada (`work/source-camara.mp4`) y no volver a tocar la carpeta original hasta la entrega.
+- **Otro proceso renombraba los archivos de la toma mientras trabajábamos.** Solución: copiar la fuente a una carpeta de trabajo propia antes de nada (`work/source-camara.mp4`) y no volver a tocar la carpeta original hasta la entrega.
 - Se trabaja a **30 fps** (la toma es de 60): reels estándar y la mitad de tiempo de render en 4K.
 
 ```bash
@@ -217,7 +217,7 @@ Acercar con `power2.inOut` hacia la idea, mantener y alejar después. Máximo de
 9. **«Te envío»:** Tutorial, Skills y Prompts entran cuando los nombra (31,9 s).
 10. **«CLAUDE» detrás de la cabeza + caja de comentario de Instagram** que escribe «Claude», con la mascota que llega saltando y una flecha (35,1 s).
 
-### 6.7 Estilo «cristal líquido» (de las presentaciones de Viegas)
+### 6.7 Estilo «cristal líquido»
 
 ```css
 background: linear-gradient(160deg, rgba(42,26,69,.52), rgba(21,10,36,.58));

@@ -1,4 +1,4 @@
-# Prompts de la guía «Reels paso a paso» · Viegas Estudio
+# Prompts de la guía «Reels paso a paso»
 
 Con la skill instalada solo necesitas los de la primera parte. Los de «Por dentro» son el modo manual: lo que hace la skill en cada pasada.
 

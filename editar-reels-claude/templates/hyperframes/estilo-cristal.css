@@ -1,4 +1,4 @@
-/* Estilo «cristal líquido» de Viegas Estudio para gráficos de reels 4K (2160×3840).
+/* Estilo «cristal líquido» para gráficos de reels 4K (2160×3840).
    El desenfoque (backdrop-filter) solo funciona si el VÍDEO está dentro del mismo render:
    por eso los gráficos se renderizan encima de base.mp4 (etapa 2), no como capa transparente aparte.
    Cambia la paleta por la de tu guía de estilo. */

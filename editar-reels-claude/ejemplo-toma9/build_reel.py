@@ -201,7 +201,7 @@ card("g-fs", FS_IN, FS_OUT,
 card("g-chat", 21.15, 23.95, '<div class="glass chat"><span class="sweep"></span>'
      '<div id="chat-me" class="bubble me">Adelanta el gráfico 3 fotogramas</div>'
      f'<div id="chat-cl" class="cl-row">{spark("ic-av")}<div id="chat-bub" class="bubble cl"><span id="chat-dots" class="dots"><i id="cdot0"></i><i id="cdot1"></i><i id="cdot2"></i></span><span id="chat-done" class="done-t">✓ Hecho</span></div></div></div>')
-card("g-guide", 25.55, 31.10, '<div id="guide-card" class="glass guide"><div class="browser"><i></i><i></i><i></i><span>Reels paso a paso · Viegas Estudio</span></div>'
+card("g-guide", 25.55, 31.10, '<div id="guide-card" class="glass guide"><div class="browser"><i></i><i></i><i></i><span>Reels paso a paso</span></div>'
      '<img id="guide-img" src="assets/guia-portada-crop.png" alt=""><span id="chip1" class="gchip c1">12 PROMPTS</span><span id="chip2" class="gchip c2">SKILLS</span></div>')
 card("g-pack", 31.95, 35.07, '<div class="glass pack"><span class="sweep"></span><div class="list-h"><span>TE ENVÍO</span></div>'
      '<div id="p0" class="prow"><span class="ck">✓</span>Tutorial completo</div><div id="p1" class="prow"><span class="ck">✓</span>Skills</div><div id="p2" class="prow"><span class="ck">✓</span>Prompts</div></div>')
