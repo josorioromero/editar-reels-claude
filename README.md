@@ -28,7 +28,7 @@ Claude te preguntará tu nombre y te llevará paso a paso. Las órdenes las ejec
 
 ## Así será tu primera vez
 
-![Recreación acelerada: Claude pregunta tu nombre, pide permiso para instalar, explica tus carpetas y te invita a pedir tu primer reel](docs/demo.gif)
+![Recreación acelerada: Claude pregunta tu nombre, pide permiso para instalar, explica tus carpetas y te invita a pedir tu primer reel](docs/primera-vez-v2.gif)
 
 *Recreación acelerada; los botones de tu app pueden verse distintos.*
 
