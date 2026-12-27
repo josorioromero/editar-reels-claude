@@ -31,6 +31,7 @@ section{border-top:1px solid var(--linea);padding-top:28px;margin-top:12px}
 details{padding:8px 0}
 summary{cursor:pointer;font-weight:600}
 details p{margin-top:8px}
+video{display:block;width:100%;height:auto;border-radius:14px;margin:14px 0 12px}
 footer{border-top:1px solid var(--linea);margin-top:36px;padding-top:20px}
 </style>
 </head>
@@ -63,6 +64,12 @@ footer{border-top:1px solid var(--linea);margin-top:36px;padding-top:20px}
 </ol>
 
 <section>
+<h2>Así será tu primera vez</h2>
+<video id="demo" src="demo.mp4" poster="poster.jpg" width="810" height="810" muted loop playsinline controls preload="metadata" aria-label="Recreación de la primera conversación: Claude pregunta tu nombre, pide permiso para instalar cinco pasos, te explica tus carpetas y te invita a pedir tu primer reel."></video>
+<p class="nota">Es una recreación acelerada. La instalación real tarda más, según tu internet, y Claude te pide permiso en cada paso. Los botones de tu app pueden verse distintos.</p>
+</section>
+
+<section>
 <h2>Si algo no va</h2>
 <details><summary>La skill no aparece en Code</summary><p>Cierra la app, vuelve a abrirla y crea otra sesión con la misma cuenta. Si sigue sin salir, arrastra el zip a la sesión y escribe «Instala esta skill».</p></details>
 <details><summary>La instalación se cortó a medias</summary><p>Abre otra sesión en Code y escribe «Sigue con el tutorial de editar-reels-claude». Retoma donde lo dejaste.</p></details>
@@ -74,6 +81,9 @@ footer{border-top:1px solid var(--linea);margin-top:36px;padding-top:20px}
 </footer>
 </main>
 <script>
+const v=document.getElementById("demo");
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)
+  new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.4}).observe(v);
 const b=document.getElementById("copiar"),f=document.getElementById("frase");
 b.addEventListener("click",async()=>{
   try{await navigator.clipboard.writeText(f.textContent);b.textContent="Copiado"}

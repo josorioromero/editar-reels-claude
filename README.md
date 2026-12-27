@@ -26,6 +26,12 @@ Guía sencilla con botón de descarga: https://josorioromero.github.io/editar-re
 
 Claude te preguntará tu nombre y te llevará paso a paso. Las órdenes las ejecuta Claude; tú solo le das permiso.
 
+## Así será tu primera vez
+
+![Recreación acelerada: Claude pregunta tu nombre, pide permiso para instalar, explica tus carpetas y te invita a pedir tu primer reel](docs/demo.gif)
+
+*Recreación acelerada; los botones de tu app pueden verse distintos.*
+
 ## Si algo no va
 - **La skill no aparece en Code:** cierra la app, vuelve a abrirla y crea otra sesión con la misma cuenta. Si sigue sin salir, arrastra el zip a la sesión y escribe: «Instala esta skill».
 - **Se cortó a medias:** abre otra sesión y escribe «Sigue con el tutorial». Retoma donde lo dejaste.
