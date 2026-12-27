@@ -30,7 +30,7 @@ Averígualo tú antes de saludar, sin contárselo:
    3. Abre la app con esta misma cuenta y pulsa **Code**.
    4. Crea una sesión nueva (**+ New** o Cmd+N), que sea **Local**, y elige la carpeta **Documentos**.
    5. Pega el mensaje que le das (con su nombre ya puesto):
-      > Soy [NOMBRE]. Usa la skill editar-reels-claude y sigue con el tutorial de la primera vez.
+      > Soy [NOMBRE]. Usa la skill editar-reels y sigue con el tutorial de la primera vez.
 5. Si no aparece la skill en Code: que cierre la app, la vuelva a abrir y cree otra sesión con la misma cuenta. Si sigue sin salir, que arrastre el zip a la sesión de Code y diga «instala esta skill».
 6. Mientras tanto, si le apetece, podéis ir pensando su estilo (colores, letra, reels que le gustan). No intentes editar vídeo aquí.
 

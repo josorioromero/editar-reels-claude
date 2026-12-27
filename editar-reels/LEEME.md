@@ -1,4 +1,4 @@
-# Skill «editar-reels-claude»
+# Skill «editar-reels»
 
 Con esta skill, Claude edita tus reels como un editor profesional. Corta silencios y tomas falsas. Te recorta del fondo para poner texto detrás de tu cabeza. Añade subtítulos con palabra clave, motion graphics de cristal líquido con rebote y zooms suaves. Pone efectos de sonido y música. Deja el volumen a −14 LUFS, el que piden Instagram y TikTok.
 
@@ -14,20 +14,20 @@ Empieza con unas preguntas sencillas. Después trabaja **por pasadas** y te ense
 ## 1 · Instalarla (la forma fácil)
 Abre Claude Code y escríbele, con la ruta de tu descarga:
 
-> Instala la skill que hay en este zip: «C:\Users\yo\Downloads\editar-reels-claude.zip». Descomprímela en mi carpeta de skills de Claude Code y comprueba que se ve el SKILL.md.
+> Instala la skill que hay en este zip: «C:\Users\yo\Downloads\editar-reels.zip». Descomprímela en mi carpeta de skills de Claude Code y comprueba que se ve el SKILL.md.
 
 Después abre una sesión nueva para que la cargue.
 
-**A mano:** descomprime el zip y copia la carpeta `editar-reels-claude` en:
+**A mano:** descomprime el zip y copia la carpeta `editar-reels` en:
 - Windows: `C:\Users\<tu usuario>\.claude\skills\`
 - Mac: `~/.claude/skills/`
 
-Tiene que quedar `.claude/skills/editar-reels-claude/SKILL.md`. La carpeta `.claude` está oculta. En Windows, actívala con Vista → Mostrar → Elementos ocultos. En Mac, pulsa Cmd + Mayús + punto.
+Tiene que quedar `.claude/skills/editar-reels/SKILL.md`. La carpeta `.claude` está oculta. En Windows, actívala con Vista → Mostrar → Elementos ocultos. En Mac, pulsa Cmd + Mayús + punto.
 
 ## 2 · Preparar el equipo (una sola vez)
 Escríbele a Claude:
 
-> Comprueba que tengo todo lo que necesita la skill editar-reels-claude y ayúdame a instalar lo que falte.
+> Comprueba que tengo todo lo que necesita la skill editar-reels y ayúdame a instalar lo que falte.
 
 Claude ejecuta `scripts/check_env.py`, te dice qué falta y te pide permiso antes de instalar cada cosa:
 
@@ -55,7 +55,7 @@ Abre Claude siempre en esa carpeta.
 ## 4 · Editar un reel
 Deja tu vídeo en `Tomas/` y escribe:
 
-> Usa la skill editar-reels-claude para editar mi última toma.
+> Usa la skill editar-reels para editar mi última toma.
 
 Claude te hará unas preguntas: qué toma, la calidad, tu estilo, la música y cuántos gráficos quieres. Después irá pasada a pasada.
 

@@ -8,28 +8,28 @@ Con la skill instalada solo necesitas los de la primera parte. Los de «Por dent
 *Paso 4 · con el zip descargado*
 
 ```text
-Instala la skill que hay en este zip: «ruta del zip, por ejemplo Descargas\editar-reels-claude.zip». Descomprímela en mi carpeta de skills de Claude Code (.claude/skills), comprueba que queda editar-reels-claude/SKILL.md y avísame cuando esté lista.
+Instala la skill que hay en este zip: «ruta del zip, por ejemplo Descargas\editar-reels.zip». Descomprímela en mi carpeta de skills de Claude Code (.claude/skills), comprueba que queda editar-reels/SKILL.md y avísame cuando esté lista.
 ```
 
 ### 2. Comprobar mi equipo
 *Paso 4 · en una sesión nueva*
 
 ```text
-Usa la skill editar-reels-claude para comprobar mi equipo. Dime qué me falta y para qué sirve cada cosa, y ayúdame a instalarlo paso a paso. Pídeme permiso antes de instalar nada.
+Usa la skill editar-reels para comprobar mi equipo. Dime qué me falta y para qué sirve cada cosa, y ayúdame a instalarlo paso a paso. Pídeme permiso antes de instalar nada.
 ```
 
 ### 3. Crear mi carpeta de reels
 *Paso 5 · una sola vez*
 
 ```text
-Usa la skill editar-reels-claude para crear mi carpeta de reels en Documentos.
+Usa la skill editar-reels para crear mi carpeta de reels en Documentos.
 ```
 
 ### 4. Editar mi reel
 *Paso 7 · cada vez que grabes*
 
 ```text
-Usa la skill editar-reels-claude para editar mi última toma de la carpeta Tomas.
+Usa la skill editar-reels para editar mi última toma de la carpeta Tomas.
 ```
 
 ### 5. Revisión final antes de publicar
@@ -50,7 +50,7 @@ Arregla lo que falle, vuelve a exportar y dime qué has cambiado.
 *Ayuda · cuando algo falle*
 
 ```text
-Ha fallado esto: «pega aquí el error o describe qué ha pasado». Usa la skill editar-reels-claude para averiguar la causa, explícamela en sencillo y arréglalo. Pídeme permiso antes de instalar o borrar nada.
+Ha fallado esto: «pega aquí el error o describe qué ha pasado». Usa la skill editar-reels para averiguar la causa, explícamela en sencillo y arréglalo. Pídeme permiso antes de instalar o borrar nada.
 ```
 
 ## Por dentro · modo manual

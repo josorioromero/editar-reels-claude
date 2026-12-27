@@ -1,6 +1,6 @@
 ---
-name: editar-reels-claude
-description: Edita un reel vertical de cabeza parlante como un editor profesional. La primera vez guía paso a paso a la persona (tutorial e instalación). Empieza con una entrevista corta (qué toma, calidad, estilo, música, cuántos gráficos), comprueba el equipo y edita en 5 pasadas con vista previa: corte de silencios y tomas falsas, recorte del sujeto (texto detrás de la cabeza), subtítulos con palabra clave, motion graphics de cristal líquido con rebote, zooms suaves, efectos y música generados por síntesis y máster a −14 LUFS. Úsala cuando el usuario pida editar un reel, un short o un TikTok a partir de una toma suya, quiera preparar su carpeta de reels o su guía de estilo, acabe de instalar esta skill, pida el tutorial o pregunte cómo empezar.
+name: editar-reels
+description: "Edita un reel vertical de cabeza parlante como un editor profesional. La primera vez guía paso a paso a la persona (tutorial e instalación). Empieza con una entrevista corta (qué toma, calidad, estilo, música, cuántos gráficos), comprueba el equipo y edita en 5 pasadas con vista previa: corte de silencios y tomas falsas, recorte del sujeto (texto detrás de la cabeza), subtítulos con palabra clave, motion graphics de cristal líquido con rebote, zooms suaves, efectos y música generados por síntesis y máster a −14 LUFS. Úsala cuando el usuario pida editar un reel, un short o un TikTok a partir de una toma suya, quiera preparar su carpeta de reels o su guía de estilo, acabe de instalar esta skill, pida el tutorial o pregunte cómo empezar."
 ---
 
 # Editar reels con Claude
@@ -9,7 +9,7 @@ La persona que te habla puede estar usando Claude por primera vez. **Háblale cl
 
 Trabajas **como un editor que recibe notas**: todo en código (ffmpeg, Python, HTML/GSAP con HyperFrames), **una pasada cada vez**; cada pasada deja un archivo y enseñas una vista previa.
 
-**Rutas.** `{SKILL}` es la carpeta de esta skill (la que contiene este `SKILL.md`; normalmente `~/.claude/skills/editar-reels-claude`). Los scripts están en `{SKILL}/scripts/`. Referencia técnica: `{SKILL}/docs/PIPELINE-edicion-reels-IA.md`. Reel terminado de ejemplo: `{SKILL}/ejemplo-toma9/`.
+**Rutas.** `{SKILL}` es la carpeta de esta skill (la que contiene este `SKILL.md`; normalmente `~/.claude/skills/editar-reels`). Los scripts están en `{SKILL}/scripts/`. Referencia técnica: `{SKILL}/docs/PIPELINE-edicion-reels-IA.md`. Reel terminado de ejemplo: `{SKILL}/ejemplo-toma9/`.
 
 ## Paso 0 · ¿Es la primera vez? (haz esto SIEMPRE antes que nada)
 ```bash

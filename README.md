@@ -11,18 +11,18 @@ Una skill para que Claude edite tus reels: tú grabas hablando a cámara y Claud
 
 Guía sencilla con botón de descarga: https://josorioromero.github.io/editar-reels-claude/
 
-**1. Descarga la skill.** Entra en [**Releases**](../../releases/latest) y pulsa **`editar-reels-claude.zip`**. No uses el botón verde «Code» ni los archivos «Source code». Si Safari descomprime el zip al bajarlo y te deja una carpeta, haz clic derecho en ella → **Comprimir**.
+**1. Descarga la skill.** Entra en [**Releases**](../../releases/latest) y pulsa **`editar-reels.zip`**. No uses el botón verde «Code» ni los archivos «Source code». Si Safari descomprime el zip al bajarlo y te deja una carpeta, haz clic derecho en ella → **Comprimir**.
 
 **2. Súbela a Claude.** En la app de Claude:
    1. Ve a **Settings → Capabilities** y activa la ejecución de código y creación de archivos.
-   2. Pulsa **Plugins** en la barra lateral → **Add** → **Upload plugin** y elige el zip.
+   2. Pulsa **Plugins** en la barra lateral → **Add** → **Upload plugin** (en español, **Subir un plugin**) y elige el zip.
       (Si en tu app aparece **Customize**: **Customize → Skills → + → Create skill → Upload a skill**.)
 
 **3. Abre la pestaña Code.** Crea una sesión nueva (**+ New**), que sea **Local**, y elige tu carpeta **Documentos**. Es un chat como el de siempre, pero con permiso para trabajar en tu Mac.
 
 **4. Escribe esto:**
 
-> Acabo de instalar la skill editar-reels-claude. Empieza el tutorial.
+> Acabo de instalar la skill editar-reels. Empieza el tutorial.
 
 Claude te preguntará tu nombre y te llevará paso a paso. Las órdenes las ejecuta Claude; tú solo le das permiso.
 
