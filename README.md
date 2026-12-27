@@ -30,6 +30,3 @@ Claude te preguntará tu nombre y te llevará paso a paso. Las órdenes las ejec
 - **La skill no aparece en Code:** cierra la app, vuelve a abrirla y crea otra sesión con la misma cuenta. Si sigue sin salir, arrastra el zip a la sesión y escribe: «Instala esta skill».
 - **Se cortó a medias:** abre otra sesión y escribe «Sigue con el tutorial». Retoma donde lo dejaste.
 - **Cualquier otra cosa:** cuéntaselo a Claude con tus palabras.
-
-## Créditos
-La skill original es de **Viegas Estudio** (© Viegas Estudio), que la distribuye gratis en Viegas Academy FREE. Puedes usarla en tus vídeos; no se puede revender. Esta es una versión modificada, no oficial: añade el tutorial y el instalador para Mac. Más detalles en [`LEEME.md`](editar-reels-claude/LEEME.md).
